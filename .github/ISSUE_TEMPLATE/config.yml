@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private support and security reports
+    url: https://gamepadbench.com/privacy
+    about: Use the support email shown on this page for privacy or security-sensitive reports.
+  - name: Open the live tester
+    url: https://gamepadbench.com/
+    about: Test your controller in the browser.

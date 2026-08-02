@@ -1,0 +1,79 @@
+name: Controller compatibility report
+description: Report a working controller, incorrect mapping, connection issue or unexpected diagnostic result.
+title: "[Controller]: "
+labels:
+  - compatibility
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Gamepad Bench. Do not include serial numbers or other personal information.
+
+  - type: input
+    id: controller
+    attributes:
+      label: Controller model
+      description: Include the brand and exact model when known.
+      placeholder: Xbox Wireless Controller (Series X|S)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: connection
+    attributes:
+      label: Connection
+      options:
+        - USB
+        - Bluetooth
+        - Wireless adapter
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: Windows 11 24H2, macOS 15.6, etc.
+    validations:
+      required: true
+
+  - type: input
+    id: browser
+    attributes:
+      label: Browser
+      placeholder: Chrome 140, Edge 140, etc.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: report_type
+    attributes:
+      label: Report type
+      options:
+        - Everything worked
+        - Controller was not detected
+        - Button mapping was incorrect
+        - Stick or trigger value looked incorrect
+        - Rumble did not work
+        - Polling-rate result looked incorrect
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened?
+      description: Describe the observed result and what you expected instead.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Troubleshooting checks
+      options:
+        - label: I tested with only one controller connected.
+        - label: I pressed a controller button while the page was focused.
+        - label: I reloaded the page and repeated the test.
