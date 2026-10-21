@@ -91,6 +91,7 @@ See [SUPPORT.md](./SUPPORT.md) for a short troubleshooting checklist before repo
 
 ## Articles
 
+- [Gamepad Bench: Test Your Controller Online Without Installing Software](./docs/gamepad-bench-introduction.md)
 - [Gamepad Bench 中文介绍：无需安装软件的在线手柄测试工具](./docs/gamepad-bench-introduction-zh.md)
 
 ## About this repository
