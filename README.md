@@ -89,6 +89,10 @@ Real controller reports help improve mappings and instructions. You can:
 
 See [SUPPORT.md](./SUPPORT.md) for a short troubleshooting checklist before reporting a problem.
 
+## Articles
+
+- [Gamepad Bench 中文介绍：无需安装软件的在线手柄测试工具](./docs/gamepad-bench-introduction-zh.md)
+
 ## About this repository
 
 This is the public showcase and feedback repository for Gamepad Bench. It intentionally does not contain the production application's source code.
